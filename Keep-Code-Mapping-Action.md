@@ -1,5 +1,3 @@
-# Keep Code Mapping Action
-
 ### Usage
 
 <map:Keep />

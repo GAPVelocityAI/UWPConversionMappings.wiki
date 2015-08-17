@@ -1,5 +1,3 @@
-# Writing a mapping for from a synchronous member to an asynchronous member  
-
 Many APIs in the new UWP platform use the  [Async/Await C#/VB](https://msdn.microsoft.com/en-us/library/hh191443.aspx) feature that makes it easy to write non blocking operations.
 
 For example the  [System.Windows.MessageBox.Show](https://msdn.microsoft.com/en-us/library/windows/apps/ms598674%28v=vs.105%29.aspx) functionality is now available as an async operation exposed by the [Windows.UI.Popups.MessageDialog.ShowAsync](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.popups.messagedialog.showasync) method.

@@ -1,5 +1,3 @@
-# WithLeftSideOfDottedAccess Code Mappings condition
-
 ### Description
 
 Verifies that the current element is a member access (an expression of the form `A.B`).
@@ -64,7 +62,7 @@ We can write the mapping as follows:
 
 Once this mapping is applied the code  the following code is generated:
 
-```csharp 
+```csharp
 public bool IsBarVisible(Windows.UI.Xaml.Controls.CommandBar bar)
 {
    return (bar.Visibility == Visibility.Visible);

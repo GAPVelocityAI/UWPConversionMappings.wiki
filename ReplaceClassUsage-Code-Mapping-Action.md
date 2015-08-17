@@ -1,7 +1,3 @@
-# ReplaceClassUsage Code Mapping Action
-
-# RedirectProperty Code Mapping Action
-
 ### Usage
 
 ```xml

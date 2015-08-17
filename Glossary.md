@@ -1,5 +1,3 @@
-\# Glossary
---------------------------------------------------------------------------------
 ### Async / Await
 
  C# and Visual Basic language feature to support asynchronous programming. See https://msdn.microsoft.com/en-us/library/hh191443.aspx .

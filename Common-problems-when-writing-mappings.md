@@ -1,6 +1,3 @@
-# Common problems when writing mappings  
-  
-
 ### UNDER CONSTRUCTION
 
 

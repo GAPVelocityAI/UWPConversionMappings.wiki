@@ -1,5 +1,3 @@
-# ActionSequence Xaml Mapping Action
-
 ### Description
 
 Applies a sequence of mapping action to the current element.

@@ -1,5 +1,3 @@
-# AddHelper Code Action  
-
 ### Description
 
 Adds a file to the target project. This file may contain the implementation of a functionality that is missing in the target platform.

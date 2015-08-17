@@ -1,6 +1,3 @@
-# Writing a mapping for event handlers  
-
-
 With the change to UWP some event handlers need to be changed . For example:
 
 ```xml

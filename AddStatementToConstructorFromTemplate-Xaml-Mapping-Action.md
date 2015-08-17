@@ -1,5 +1,3 @@
-#  AddStatementToConstructorFromTemplate Xaml Mapping Action  
-
 ### Description
 
 Adds an statement to the constructor of the current XAML page. The statement is specified using a code template as with the ReplaceWithTemplate Code Action.

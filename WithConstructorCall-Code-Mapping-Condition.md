@@ -1,7 +1,3 @@
-# WithConstructorCall Code Mapping Condition
-
-
-
 ### Usage
 
 ```xml

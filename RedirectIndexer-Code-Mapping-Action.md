@@ -1,6 +1,3 @@
-# RedirectIndexer Code Mapping Action
-
-
 ### Usage
 
 ```xml

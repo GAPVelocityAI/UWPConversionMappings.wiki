@@ -1,5 +1,3 @@
-# ReplaceParameterDeclarationType Code Action
-
 ### Usage
 
 ```xml

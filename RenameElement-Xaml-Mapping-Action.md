@@ -1,5 +1,3 @@
-# RenameElement Xaml Mapping Action  
-
 ### Description
 
 Changes the name or namespace of an element .

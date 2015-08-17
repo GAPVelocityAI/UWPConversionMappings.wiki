@@ -1,5 +1,3 @@
-# WithCalledMemberOwner Code Mapping
-
 ### Description
 
 Tests conditions against the owner of a method being called.

@@ -1,13 +1,8 @@
-# CommentOut Code Mapping Action
-
-
 ### Usage
-
 
 ```xml
 <map:CommentOut />
 ```
-
 
 ### Description
 

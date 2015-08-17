@@ -1,7 +1,4 @@
-# Reusing mappings  
-
 ​A mapping can reuse the actions of other mappings. Avoiding the need of copy/pasting existing actions.​​
-
 
 In order to make a mapping reusable it must have a name. The `CodeMapPackage` class has a property named `Name` which will be used by other mappings to import it. As you can see in the example below. A mapping named `System.Windows.UIElement` is used to map the event `Tap` and the declaration of the event handler for the class `System.Windows.UIElement` .
 

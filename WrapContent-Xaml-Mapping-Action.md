@@ -1,6 +1,3 @@
-# WrapContent Xaml Mapping Action
-
-
 ### Description
 
 Generates a wrapper element for the content of the current element.

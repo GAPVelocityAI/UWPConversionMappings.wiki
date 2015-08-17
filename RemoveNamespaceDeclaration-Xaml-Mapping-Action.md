@@ -1,5 +1,3 @@
-# RemoveNamespaceDeclaration Xaml Mapping Action  
-
 ### Description
 
 Removes an Xml/Xaml namespace declaration from the current element.

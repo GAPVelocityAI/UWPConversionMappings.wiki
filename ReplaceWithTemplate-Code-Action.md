@@ -1,8 +1,4 @@
-# ReplaceWithTemplate Code Action  
-
 ### Description
-
-
 
 Replaces the current expression with the result of evaluating a C# code template.
 

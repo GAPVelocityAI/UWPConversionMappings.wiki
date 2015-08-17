@@ -1,5 +1,3 @@
-# IsExpressionOfType Code Mapping Action
-
 ### Description
 
 This condition succeeds if the full name of the type of the current expression is the same as the specified in the `Type` property.

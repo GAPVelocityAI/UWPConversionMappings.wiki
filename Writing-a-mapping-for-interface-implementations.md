@@ -1,5 +1,3 @@
-# Writing a mapping for interface implementations  
-
 There may be the case that an interface that exists in both the source and the target platform has some differences on its members.
 
 For example the `System.Windows.Data.IValueConverter` (https://msdn.microsoft.com/en-US/library/windows/apps/system.windows.data.ivalueconverter(v=vs.105).aspx) interface has different parameter types for `Convert` and `ConvertBack` methods in the UWP  interface `Windows.UI.Xaml.Data.IValueConverter` ( https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.data.ivalueconverter  ) .

@@ -1,5 +1,3 @@
-# IsStringLiteralMatchingRegex Code Mapping Condition
-
 ### Description
 
 Determines if the current element is a C# string literal that is a match of the specified regular expression.

@@ -1,5 +1,3 @@
-# ReplaceParameterMember Code Action  
-
 ### Description
 
 Replaces properties or method names from parameter values of method declarations.

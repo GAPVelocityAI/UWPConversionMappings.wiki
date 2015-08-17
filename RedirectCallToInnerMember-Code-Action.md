@@ -1,6 +1,3 @@
-# RedirectCallToInnerMember Code Action
-
-
 ### Description
 
 Changes the method to be called for a call to an inner member.

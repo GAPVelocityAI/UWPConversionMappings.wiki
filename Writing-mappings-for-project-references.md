@@ -1,5 +1,3 @@
-#  Writing mappings for project references  
-
 A Windows Phone Silverlight project may contain references to other assemblies that either need to be removed or changed to another reference.
 
 For example if we want to remove the reference to the **Microsoft.Phone.Control.Maps.dll** assembly .

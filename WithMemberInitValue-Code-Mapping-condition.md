@@ -1,5 +1,3 @@
-# WithMemberInitValue Code Mapping Condition
-
 ### Usage
 
 ```xml

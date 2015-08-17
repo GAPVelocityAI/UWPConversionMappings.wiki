@@ -1,6 +1,3 @@
-# MarkAsNotMapped Xaml Mapping Action  
-
-
 ### Description
 
 Comments out the specified Xaml element or property. This action also generates a messages that will be added to the migration report indicating that manual changes may be required after the migration.

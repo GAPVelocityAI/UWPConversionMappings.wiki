@@ -1,5 +1,3 @@
-# SetPropertyValueToComplexElement Xaml Mapping Action  
-
 ### Description
 
 This action is used to set the value of an element to a complex value.

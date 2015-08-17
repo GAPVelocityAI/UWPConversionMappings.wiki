@@ -1,5 +1,3 @@
-# ReplaceAttributeValue Xaml Mapping Action  
-
 ### Description
 
 Replaces the value of a given attribute  given that the value matches a regular expression.

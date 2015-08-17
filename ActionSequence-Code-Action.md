@@ -1,5 +1,3 @@
-# ActionSequence Code Action  
-
 ### Description
 
 This code mapping action is used to apply several mapping actions to the current element.

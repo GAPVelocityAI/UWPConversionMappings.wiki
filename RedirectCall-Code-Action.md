@@ -1,6 +1,3 @@
-# RedirectCall Code Action  
-
-
 ### Description
 
 Changes the method to be called for a given method call.

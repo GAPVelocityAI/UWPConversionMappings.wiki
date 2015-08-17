@@ -1,5 +1,3 @@
-# ReplaceEventHandlerParameterMember Xaml Mapping Action  
-
 ### Description
 
 

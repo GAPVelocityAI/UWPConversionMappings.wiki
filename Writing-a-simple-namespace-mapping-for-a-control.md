@@ -1,5 +1,3 @@
-# Writing a simple namespace mapping for a control
-
 Windows Phone Silverlight applications use XAML to define Phone pages. This files contain elements that must be changed when converting the application to UWP.
 
 For example the Microsoft.Phone.Controls.WebBrowser element :

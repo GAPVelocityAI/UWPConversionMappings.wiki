@@ -1,5 +1,3 @@
-# ReplaceWithMethodCall Code Mapping Action
-
 ### Usage
 
 ```xml

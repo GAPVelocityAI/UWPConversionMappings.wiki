@@ -1,6 +1,3 @@
-# Writing mappings for 'using' directives  
-
-
 The `using` namespace directives ( https://msdn.microsoft.com/en-us/library/zhdeatwt.aspx ) may need conversion too. For example if an C# file contains the following `using` declarations:
 
 ```csharp

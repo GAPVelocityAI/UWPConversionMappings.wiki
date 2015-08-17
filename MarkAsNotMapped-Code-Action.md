@@ -1,5 +1,3 @@
-# MarkAsNotMapped Code Action
-
 ### Description
 
 This mapping action generates an entry in the conversion report that indicates the target element (method, property, class) has no equivalent on the target platform.

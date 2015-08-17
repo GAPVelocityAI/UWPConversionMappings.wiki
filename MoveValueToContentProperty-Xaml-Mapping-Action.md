@@ -1,5 +1,3 @@
-# MoveValueToContentProperty Xaml Mapping Action
-
 ### Usage
 
 ```xml

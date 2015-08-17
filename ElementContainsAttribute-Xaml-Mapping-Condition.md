@@ -1,5 +1,3 @@
-# ElementContainsAttribute Xaml Mapping Condition
-
 ### Description
 
 Verifies that the current element contains the specified element and that its value matches with the specified regular expression.

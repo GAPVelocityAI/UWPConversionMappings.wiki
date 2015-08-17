@@ -1,5 +1,3 @@
-# RemoveParameter Code Mapping Action
-
 ### Usage
 
 ```xml

@@ -1,5 +1,3 @@
-# RenameProperty Xaml Mapping Action
-
 ### Description
 
 Renames a property of a Xaml element
@@ -20,7 +18,7 @@ Renames a property of a Xaml element
 
 #### Example #1
 
- 
+
 
  Say that we want to convert the 'Text' property of the 'ApplicationBarMenuItem' control to the 'Label' property of the 'AppBarButton' control on UWP.
 

@@ -1,5 +1,3 @@
-# WithMethodCall Code Mappings condition
-
 ### Usage
 
 <map:WithMethodCall>

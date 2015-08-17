@@ -1,5 +1,3 @@
-# BindPropertyValueElement Xaml mapping action  
-
 ### Description
 
 This action is used to assign a variable to the value of the current property .

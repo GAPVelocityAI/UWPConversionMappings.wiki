@@ -1,5 +1,3 @@
-# WithAssignmentLeftSide Code Mapping Condition
-
 ### Description
 
 Allows testing conditions against the left side of an assignment. This means that for an expression a.b = c, we could change the *current expression to `a.b` .

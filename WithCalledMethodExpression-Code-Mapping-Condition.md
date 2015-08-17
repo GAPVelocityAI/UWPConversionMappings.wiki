@@ -1,5 +1,3 @@
-# WithCalledMethodExpression Code Mapping Condition
-
 ### Description
 
 Tests conditions against the method reference expression of a method call expression.

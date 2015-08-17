@@ -1,5 +1,3 @@
-# Writing XAML Mappings  
-
 Windows Phone 8.0 Silverilght uses XAML to describe pages and user controls. These XAML files have references to controls and code tied to the Windows Phone platform.
 
 The UWP conversion tool provides a mechanism for creating mappings of Xaml code. These mappings are stored in '.xmap' files . The following code shows an example of a Xaml mapping file:

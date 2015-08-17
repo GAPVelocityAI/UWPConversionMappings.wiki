@@ -1,5 +1,3 @@
-# AnyConditionApplies Xaml Mapping Condition  
-
 ### Description
 
 Verifies if at least one subcondition succeeds.

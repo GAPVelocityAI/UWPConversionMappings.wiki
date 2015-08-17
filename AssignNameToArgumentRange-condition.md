@@ -1,5 +1,3 @@
-# AssignNameToArgumentRange condition  
-
 ### Description
 
 Assigns a name to an argument range.

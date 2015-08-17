@@ -1,8 +1,4 @@
-# Writing a mapping using a completed action pattern
-
 ### The problem
-
-
 
 The mappings mechanism works by processing individual API usages. For example you can write a code mapping for a specific method call such as System.Windows.MessageBox.Show. However there are scenarios where several elements could be converted to one element. For example the Windows Phone 8 Silverlight that is used to search on contacts (Contacts.SearchAsync https://msdn.microsoft.com/en-US/library/windows/apps/microsoft.phone.userdata.contacts.searchasync(v=vs.105).aspx), requires you to set an event handler for processing de data when it's available.
 

@@ -1,5 +1,3 @@
-# AssignName Code Mappings condition  
-
 ### Description
 
 This condition is used to assign a name to the current element being tested.

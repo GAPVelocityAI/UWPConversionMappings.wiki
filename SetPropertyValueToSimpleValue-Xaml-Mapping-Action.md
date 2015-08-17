@@ -1,5 +1,3 @@
-# SetPropertyValueToSimpleValue Xaml Mapping Action
-
 ### Description
 
 Sets the value of a string property on the current element.

@@ -1,5 +1,3 @@
-# ReplaceEventHandlerBodyWithTemplate Xaml Mapping Action  
-
 ### Description
 
 

@@ -1,5 +1,3 @@
-# Writing code mappings  
-
 Mappings are used to specify the way a Windows Phone Silverlight  API is converted to a Windows UWP API.
 
 These mappings are specified for each source property, method, event or class to be converted to the target platform.

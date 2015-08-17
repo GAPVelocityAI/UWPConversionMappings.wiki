@@ -1,6 +1,3 @@
-# ChangeEventHandlerEventArgsType Xaml Mapping Action
-
-
 ### Description
 
 This action is used assuming that the current property refers to an event handler.

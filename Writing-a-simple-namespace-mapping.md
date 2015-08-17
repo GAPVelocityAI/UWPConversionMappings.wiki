@@ -1,5 +1,3 @@
-# Writing a simple namespace mapping
-
 ## The Problem
 
 Some Windows Phone Silverlight APIs have the same class names as their equivalents in UWP . A common difference is the namespace .

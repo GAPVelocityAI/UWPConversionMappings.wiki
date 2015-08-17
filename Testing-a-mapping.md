@@ -1,6 +1,3 @@
-# Testing a mapping
-
-
 There are 4 types of mappings in the UWP conversion tool:
 
 1. C# Code Mappings ( *.map files )

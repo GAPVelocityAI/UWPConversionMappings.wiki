@@ -1,5 +1,3 @@
-# CommentOutElement Xaml Mapping Action  
-
 ### Description
 
 Comments out the current XAML element.

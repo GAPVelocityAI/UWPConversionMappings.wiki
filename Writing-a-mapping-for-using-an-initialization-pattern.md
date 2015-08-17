@@ -1,6 +1,3 @@
-# Writing a mapping using an initialization pattern  
-
-
 ### The problem
 
 The mappings mechanism works by processing individual API usages. For example you can write a code mapping for a specific method call such as System.Windows.MessageBox.Show. However there are scenarios where several elements could be converted to one element. For example the PhoneCallTask class https://msdn.microsoft.com/library/windows/apps/microsoft.phone.tasks.phonecalltask(v=vs.105).aspx (and several other task classes) work by following a pattern like this:

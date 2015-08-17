@@ -1,6 +1,3 @@
-# ReplaceParameterValue Code Action
-
-
 ### Usage
 
 ```xml

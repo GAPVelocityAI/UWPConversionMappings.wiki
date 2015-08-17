@@ -1,6 +1,3 @@
-# WithArgument Code Mappings condition  
-
-
 ### Description
 
 Applies a condition to the specified argument expression of a method call.

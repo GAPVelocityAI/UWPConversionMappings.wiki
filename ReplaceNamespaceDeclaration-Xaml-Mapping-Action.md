@@ -1,7 +1,3 @@
-# ReplaceNamespaceDeclaration Xaml Mapping Action  
-
-
-
 ### Description
 
 

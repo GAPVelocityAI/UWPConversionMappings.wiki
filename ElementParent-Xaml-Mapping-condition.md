@@ -1,6 +1,3 @@
-# ElementParent Xaml Mapping condition
-
-
 ### Description
 
 This condition succeeds if the parent of the current XAML element is the one specified with the `ParentElementName` and `ParentElementNamespace`.

@@ -1,5 +1,3 @@
-# RedirectProperty Code Mapping Action
-
 ### Usage
 
 ```xml

@@ -1,6 +1,3 @@
-# Writing case-based conditional mappings
-
-
 There are situations when the conversion of an APIs depend on the arguments or the way the member is invoked.
 
 Conditional mappings allows the deconstruction of expressions.

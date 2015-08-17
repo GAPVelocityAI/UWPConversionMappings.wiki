@@ -1,6 +1,3 @@
-# ArgumentCount Code Mappings condition
-
-
 ### Description
 
 Checks the number of arguments of a method call.

@@ -1,5 +1,3 @@
-#  ReplaceStaticResourceWithThemeResource Xaml Mapping Action  
-
 ### Description
 
 Replaces a `StaticResource` usage with a `ThemeResource` usage on a property value.

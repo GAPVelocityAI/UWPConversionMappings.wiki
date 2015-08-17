@@ -1,5 +1,3 @@
-# ReplaceMethodBodyWithTemplate Code Action  
-
 ### Description
 
 Replaces the body of a method declaration where this action is applied.

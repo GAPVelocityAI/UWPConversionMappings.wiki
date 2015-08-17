@@ -1,6 +1,3 @@
-# RemoveCurrentStatement Code Mapping Action
-
-
 ### Usage
 
 ```xml

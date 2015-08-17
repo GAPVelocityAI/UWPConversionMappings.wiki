@@ -1,5 +1,3 @@
-# AddNamespaceImport Code Mapping Action
-
 ### Description
 
 Adds a C# `using` directive for the given namespace name in the current file.

@@ -1,5 +1,3 @@
-# ReplacePropertyValueWithParentResource Xaml Mapping Action
-
 ### Usage
 
 ```

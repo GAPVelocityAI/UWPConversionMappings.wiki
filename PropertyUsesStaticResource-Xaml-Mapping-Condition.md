@@ -1,6 +1,3 @@
-# PropertyUsesStaticResource Xaml Mapping Condition
-
-
 ### Description
 
 

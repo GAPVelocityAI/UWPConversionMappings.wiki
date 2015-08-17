@@ -1,5 +1,3 @@
-# WithAssignment Code Mapping Condition
-
 ### Description
 
 Verifies that the current expression is a C# assignment.

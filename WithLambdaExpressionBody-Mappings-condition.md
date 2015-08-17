@@ -1,5 +1,3 @@
-#  WithLambdaExpressionBody Mappings condition  
-
 ### Usage
 
 ```xml

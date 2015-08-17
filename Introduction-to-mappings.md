@@ -1,6 +1,3 @@
-# Introduction to mappings
-
-
 ## What is a mapping?
 
 A mapping is a small specification of how to convert an API from a one platform to another.

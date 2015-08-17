@@ -1,5 +1,3 @@
-# AddPreStatementFromTemplate Code Action
-
 ### Description
 
 This mapping action is used to add a statement before the statement where the current expression is located.

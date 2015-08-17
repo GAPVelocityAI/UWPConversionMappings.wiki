@@ -1,5 +1,3 @@
-# AllConditionsApply Code Mapping Action
-
 ### Usage
 
 ```xml
