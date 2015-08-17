@@ -5,11 +5,11 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 
 ## Contents
 
-**Overview **
+**Overview**
 
 - [Introduction to mappings](wiki/Introduction-to-mappings)
 
-**Writing mappings **
+**Writing mappings**
 
 - [Writing code mappings](wiki/WritingCodeMappings)
 - [Writing XAML Mappings](wiki/WritingXamlMappings)
@@ -29,7 +29,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [Common problems when writing mappings](wiki/Common-problems-when-writing-mappings)
 
 
-**Code Mapping Actions **
+**Code Mapping Actions**
 
 - [ActionSequence ](wiki/ActionSequence-Code-Action)
 - [AddHelper ](wiki/AddHelper-Code-Action)
@@ -54,7 +54,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [ReplaceWithProperty](wiki/ReplaceWithProperty-Code-Action)
 - [ReplaceWithTemplate](wiki/ReplaceWithTemplate-Code-Action)
 
-**Code Mapping Conditions **
+**Code Mapping Conditions**
 
 - [AllConditionsApply ](wiki/AllConditionsApply-Code-Mapping-Condition)
 - [ArgumentCount ](wiki/ArgumentCount-Code-Mappings-condition)
@@ -75,7 +75,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [WithMemberInitValue ](wiki/WithMemberInitValue-Code-Mapping-condition)
 - [WithMethodCall ](wiki/WithMethodCall-Code-Mappings-condition)
 
-**XAML mapping actions **
+**XAML mapping actions**
 
 - [ActionSequence](wiki/ActionSequence-Xaml-Mapping-Action)
 - [AddStatementToConstructorFromTemplate](wiki/AddStatementToConstructorFromTemplate-Xaml-Mapping-Action)
@@ -99,13 +99,13 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [WrapContent](wiki/WrapContent-Xaml-Mapping-Action)
 
 
-**XAML mapping conditions **
+**XAML mapping conditions**
 
 - [AnyConditionApplies](wiki/AnyConditionApplies-Xaml-Mapping-Condition)
 - [ElementContainsAttribute](wiki/ElementContainsAttribute-Xaml-Mapping-Condition)
 - [ElementParent](wiki/ElementParent-Xaml-Mapping-condition)
 - [PropertyUsesStaticResource](wiki/PropertyUsesStaticResource-Xaml-Mapping-Condition)
 
-**Misc **
+**Misc**
 
 - [Glossary](wiki/Glossary)
