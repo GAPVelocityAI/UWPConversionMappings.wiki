@@ -83,7 +83,7 @@ async void SetMapView(Windows.UI.Xaml.Controls.Maps.MapControl aMap)
 
 The `WithCalledMemberOwner` code action is used in this case to capture parts of a expression. The following picture shows how the different parts of the expression are captured.
 
-![capturing parts of a call](images/capturingpartsofacall.jpg)
+![capturing parts of a call](capturingpartsofacall.jpg)
 
 
 ### Notes

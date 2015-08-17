@@ -97,7 +97,7 @@ To do this conversion we can write the following mapping:
 
 The following picture shows how this mapping condition  identify different parts of the source code expression.
 
-![constructor expression analysis](images/constructormatchingPc.jpg)
+![constructor expression analysis](constructormatchingPc.jpg)
 
 ### Notes
 

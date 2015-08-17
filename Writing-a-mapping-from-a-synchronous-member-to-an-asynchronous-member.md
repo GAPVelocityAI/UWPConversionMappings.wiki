@@ -32,7 +32,7 @@ In this case the original Windows Phone Silverlight program blocks the execution
 
 Once the user clicks the 'Ok' button the execution resumes in the following line. As displayed in the following picture:
 
-![UI Execution break](images/windowsphone8msgbox.gif)
+![UI Execution break](windowsphone8msgbox.gif)
 
 In order to archive the same functionallity on Windows UWP we need to use the MessageDialog.ShowAsync operation.
 

@@ -82,7 +82,7 @@ void SetElementCoordinate(Windows.UI.Xaml.Controls.ContentControl element)
 
 The`WithAssignment` mapping condition is useful when it is necessary to extract parts of an assignment expression. Here's an illustration on how this works:
 
-![Assignment example](images/assignmentexample.jpg)
+![Assignment example](assignmentexample.jpg)
 
 
 

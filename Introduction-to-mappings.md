@@ -40,14 +40,14 @@ Here's a simplified execution of the mapping process using the mappings describe
 
 We start with a the AST of a C# file from the input project:
 
-![step 0 ](images/codemappingstep0.jpg)
+![step 0 ](codemappingstep0.jpg)
 
 
 **Step 1**
 
 We start by visiting the declaration of the `MyMap` property, this property has a type `Microsoft.Phone.Controls.Maps.Map`.
 
-![step 1 ](images/codemappingstep1.jpg)
+![step 1 ](codemappingstep1.jpg)
 
 If we lookup our mapping tables we find there's mapping for the type reference. We then apply the action which says that we have to replace it by the `Windows.UI.Xaml.Controls.Maps.MapControl` class.
 
@@ -57,7 +57,7 @@ After performing this change,  the traversal process is resumed.
 
 The next stop in our tree traversal process is the object instantiation expression of the `System.Device.Location.GeoCoordinate` class.
 
-![step 2 ](images/codemappingstep2.jpg)
+![step 2 ](codemappingstep2.jpg)
 
  If we lookup in our mapping table we see that we need to convert it to an instantiation of `Windows.Devices.Geolocation.Geopoint` with some extra details described above.
 
@@ -68,7 +68,7 @@ The next stop in our tree traversal process is the object instantiation expressi
 
 The next stop in our tree traversal process is the call to the `Microsoft.Phone.Controls.Maps.Map.SetView` method.
 
-![step 3 ](images/codemappingstep3.jpg)
+![step 3 ](codemappingstep3.jpg)
 
 If we lookup at the mapping tables, we can see that it instruct the conversion tool to replace the method call with a call to `TrySetViewAsync` with an `await` modifier.
 
@@ -78,7 +78,7 @@ After performing this change,  the traversal process is resumed.
 
 The next stop in our tree traversal process is the call to the `System.Diagnostics.Debug.WriteLine` method.
 
-![step 4 ](images/codemappingstep4.jpg)
+![step 4 ](codemappingstep4.jpg)
 
 If we lookup in our mapping tables we can see there's no mapping for this API, so the conversion tool will keep it unchanged.
 
@@ -88,4 +88,4 @@ If we lookup in our mapping tables we can see there's no mapping for this API, s
 
 Since there are no more elements to inspect, the traversal process stops. An additional process will make sure that *awaited methods* are invoked inside method with the `async` modifiers.
 
-![step 5 ](images/codemappingstep5.jpg)
+![step 5 ](codemappingstep5.jpg)

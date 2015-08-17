@@ -71,7 +71,7 @@ public bool IsBarVisible(Windows.UI.Xaml.Controls.CommandBar bar)
 
 It is important to remark that this action changes the expression being tested for all its child conditions. This means that the `map:AssignName` specified as the inner condition will act on the left side of the expression. This effect is illustrated here:
 
-![WithLeftSideOfDOttedAccess behavior](images/withleftsideofdottedaccessexample.jpg)
+![WithLeftSideOfDOttedAccess behavior](withleftsideofdottedaccessexample.jpg)
 
 
 ### Notes

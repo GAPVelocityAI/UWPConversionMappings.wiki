@@ -3,12 +3,12 @@ A Windows Phone Silverlight project may contain references to other assemblies t
 For example if we want to remove the reference to the **Microsoft.Phone.Control.Maps.dll** assembly .
 
 
-![mapsref](images/mapsreference.jpg)
+![mapsref](mapsreference.jpg)
 
 When converting this application the resulting project will have a reference to the same assembly (now missing):
 
 
-![missing assembly ref](images/missingmapsreference.jpg)
+![missing assembly ref](missingmapsreference.jpg)
 
 
 To remove this reference as part of the migration process we can add a .refmap file to the %LOCALAPPDATA%\Mobilize.NET\Mappings directory. We can name this file **Maps.refmap** .

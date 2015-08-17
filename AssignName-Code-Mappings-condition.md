@@ -68,4 +68,4 @@ Here's an implementation of this mapping:
 
 The condition of this mapping expression extracts parts of the original expression. The following picture shows how the different parts of the expression are captured:
 
-![assign name example](images/assignnameexample.jpg)
+![assign name example](assignnameexample.jpg)

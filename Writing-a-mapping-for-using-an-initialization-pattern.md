@@ -41,7 +41,7 @@ With this metadata element we instruct the migration tool to search for this ini
 
  ere's an example of how this directive operates:
 
-![initgroup](images/initializationgrouppingPc.jpg)
+![initgroup](initializationgrouppingPc.jpg)
 
 Having this grouping we can write a mapping as follows:
 
@@ -88,7 +88,7 @@ Having this grouping we can write a mapping as follows:
 
 As shown above, when the `MapPackage` of a class specifies `GROUP_INIT_STATEMENTS` metadata element, the conversion tool will try to group the initalization statements before applying mapping. Once the mappings are groupped we can apply a complex mapping such as:
 
-![constructorMatching](images/constructormatchingPc.jpg)
+![constructorMatching](constructormatchingPc.jpg)
 
 ### Fallback to a helper class
 

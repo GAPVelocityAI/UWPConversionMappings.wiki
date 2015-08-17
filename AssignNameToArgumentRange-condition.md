@@ -68,7 +68,7 @@ Here's an implementation of this mapping:
 ```
 The `AssignNameToArgumentRange` condition is going to capture the specified arguments as shown in the following picture:
 
-![AssignNameToArgumentRange example](images/AssignNameToArgumentRangeExample.jpg)
+![AssignNameToArgumentRange example](AssignNameToArgumentRangeExample.jpg)
 
 ### Notes
 
