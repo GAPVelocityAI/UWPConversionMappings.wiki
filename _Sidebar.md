@@ -16,6 +16,7 @@
 - [Writing conditional Xaml Mappings](wiki/Writing-conditional-Xaml-Mappings)
 - [Writing mappings for namespace import directives](wiki/Writing-mappings-for-namespace-import-directives)
 - [Writing mappings for project references](wiki/Writing-mappings-for-project-references)
+- [Writing mappings for XAML attached properties](wiki/Writting-mappings-for-XAML-attached-properties)
 
 - [Testing a mapping](wiki/Testing-a-mapping)
 
