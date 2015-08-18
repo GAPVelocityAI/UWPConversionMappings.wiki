@@ -30,7 +30,7 @@ Here's an example of a basic map file.
 
 
 ### MapUnit
-sk
+
 A mapping file contains a `MapUnit`. A map unit can have one or more `CodeMapPackage`.
 
 ### CodeMapPackage
