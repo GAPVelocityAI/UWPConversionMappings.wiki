@@ -51,7 +51,7 @@ After applying this mapping on the previous code snippet, we get the following U
 ```csharp
      Map mapControl;
      ...
-     return mapControl.MapChildren.Count;
+     return mapControl.MapElements.Count;
 ```
 
 ### Notes
