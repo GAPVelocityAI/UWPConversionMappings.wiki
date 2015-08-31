@@ -46,8 +46,8 @@ public double RetrieveLatitude(Windows.Devices.Geolocation.Geopoint c)
 We change use the RedirectProperty mapping action to perform this change:
 
 ```xaml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="System.Device.Location.GeoCoordinate">
       <map:CodeMapPackage.Maps>

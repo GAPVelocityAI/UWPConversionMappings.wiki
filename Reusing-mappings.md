@@ -4,8 +4,8 @@ In order to make a mapping reusable it must have a name. The `CodeMapPackage` cl
 
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="System.Windows.UIElement" Name="System.Windows.UIElement">
       <map:CodeMapPackage.Maps>
@@ -27,8 +27,8 @@ The example above works when an instance of an `UIElement` is referenced as an `
 In order to solve this issue we need to import the mappings into the Child classes.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers"
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers"
          xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'>
 	<MapUnit.Elements>
 		<map:CodeMapPackage Type="Microsoft.Phone.Controls.Pivot">
@@ -52,8 +52,8 @@ In order to solve this issue we need to import the mappings into the Child class
 Xaml mappings can also be reused to avoid duplication. For example the following mapping brings all the mappings from the `CommonEventsToChange` .
 
 ```xml
-<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers'
-         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=XamlMapper'
+<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers'
+         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=Mobilize.XamlMapper'
          xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' >
     <MapUnit.Elements>
         <xmap:XamlElementMapper ElementName="WebBrowser"

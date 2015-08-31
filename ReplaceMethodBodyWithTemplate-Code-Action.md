@@ -18,8 +18,8 @@ This action is commonly used when creating a mapping for an event handler. See [
 The following mapping will add an `if` statement that wraps the method body with a condition regarding its first parameter.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-   xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+   xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
    <MapUnit.Elements>
       <map:CodeMapPackage Type="System.Windows.UIElement" Name="System.Windows.UIElement">
          <map:CodeMapPackage.Maps>

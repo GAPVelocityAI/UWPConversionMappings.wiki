@@ -47,8 +47,8 @@ public void DoTask(List<int> aList)
 Here we use the `WithMethodCall` element to identify the method call and perform more inner checks.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
    <MapUnit.Elements>
       <map:CodeMapPackage Type="System.Collections.Generic.List">
          <map:CodeMapPackage.Maps>

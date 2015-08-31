@@ -22,8 +22,8 @@ The equivalent UWP code for this group of instructions is the following:
 The conversion tool provides a way to deal with these kind of scenarios where it's common to find a group of initialization statements and a call to an action method.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.Tasks.PhoneCallTask">
       <map:CodeMapPackage.Maps>
@@ -46,8 +46,8 @@ With this metadata element we instruct the migration tool to search for this ini
 Having this grouping we can write a mapping as follows:
 
 ```xml
-   <MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+   <MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.Tasks.PhoneCallTask">
       <map:CodeMapPackage.Maps>

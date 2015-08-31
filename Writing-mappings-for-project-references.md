@@ -16,7 +16,7 @@ To remove this reference as part of the migration process we can add a .refmap f
 
  ```xml
 <ReferenceMap Id="Microsoft.Phone.Controls"
-              xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Projects;assembly=ExtensibleMappers">
+              xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Projects;assembly=Mobilize.ExtensibleMappers">
 
 	<ReferenceMap.Obsolete>
 		<Assembly Name="Microsoft.Phone.Controls.Maps" />

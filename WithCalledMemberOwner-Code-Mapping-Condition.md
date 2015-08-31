@@ -23,8 +23,8 @@ The inner conditions of this element are tested against the `anInstance` part of
 The following example captures the  variable holding a reference calls to `Microsoft.Phone.Maps.Controls.Map.SetView` in order to transform them to calls to `MapControl.TrySetView` .
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.Maps.Controls.Map">
       <map:CodeMapPackage.Maps>

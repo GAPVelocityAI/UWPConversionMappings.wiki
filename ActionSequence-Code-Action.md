@@ -33,8 +33,8 @@ For this example we want to convert call to method  `MyNamespace.MyClassToBeConv
 We can use the `ActionSequence` action to do this as follows:
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
    <MapUnit.Elements>
       <map:CodeMapPackage Type="MyNamespace.MyClassToBeConverted">
          <map:CodeMapPackage.Maps>

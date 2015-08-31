@@ -15,9 +15,9 @@ This XAML mapping action replaces the value of the property with a static resour
 ### Properties
 
 
-| ​Property                                 |   ​Usage           |  ​Description
-|------------------------------------------|-------------------|--------------------
-| ReplacePropertyValueWithParentResource   |  Content property | A XAML template with the value of the new resource being generated
+| ​Property                       |   ​Usage           |  ​Description
+|--------------------------------|-------------------|--------------------
+| ReplacementTemplateContents    |  Content property | A XAML template with the value of the new resource being generated
 
 
 ### Example
@@ -27,8 +27,8 @@ Say for example that we want to move all the 'Content' properties of buttons to 
 We can write the following mapping:
 
 ```xml
-<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers'
-         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=XamlMapper'
+<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers'
+         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=Mobilize.XamlMapper'
          xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' >
   <MapUnit.Elements>
     <xmap:XamlElementMapper ElementName="Button" ElementNamespace="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
@@ -77,4 +77,4 @@ We get the following code:
 
 ### Notes
 
-- The value of the `ReplacePropertyValueWithParentResource` must be a valid XAML string
+- The value of the `ReplacementTemplateContents` must be a valid XAML string

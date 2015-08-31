@@ -25,8 +25,8 @@ We're going to take the `Header` and `Items` property of the ExpanderView contro
 The mapping looks like this:
 
 ```xml
-<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers'
-         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=XamlMapper'
+<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers'
+         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=Mobilize.XamlMapper'
          xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' >
     <MapUnit.Elements>
         <xmap:XamlElementMapper ElementName="ExpanderView" ElementNamespace="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone.Controls.Toolkit">

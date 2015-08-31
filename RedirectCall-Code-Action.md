@@ -6,11 +6,11 @@ This action can be used to change calls for `A.SourceMethod() `to  `A.TargetMeth
 
 ### Properties
 
-|Property          |​Usage       |​Description                                                                    |
+|Property          |Usage       |Description                                                                    |
 |------------------|------------|-------------------------------------------------------------------------------|
-|​NewMethod         |​Required    |The name of the new method to be called                                        |
-|​NewMethodOwner    |Optional    | An optional name for the new method owner                                     |
-|​​AddAwait          |​Optional    | ​If set to `True` an `await` keyword will be added to the target method call.  |
+|NewMethod         |Required    | The name of the new method to be called                                       |
+|NewMethodOwner    |Optional    | An optional name for the new method owner                                     |
+|AddAwait          |Optional    | If set to `True` an `await` keyword will be added to the target method call.  |
 
 
 ### Example
@@ -23,8 +23,8 @@ Say that we want to replace the `System.Net.WebResponse.Close` method calls to c
 The mapping for this scenario looks like this;
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="System.Net.WebResponse" >
       <map:CodeMapPackage.Maps>

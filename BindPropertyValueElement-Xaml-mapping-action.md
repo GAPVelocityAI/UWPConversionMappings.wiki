@@ -9,7 +9,8 @@ This XAML mapping action is commonly used in conjunction with the [SetPropertyVa
 | ​Property        |   ​Usage          |  ​Description
 |-----------------|------------------|--------------------
 | ContextKeyName  | Required         | The name of the variable that is going to hold the value of the current property
-
+| PropertyName    | Optional         | The name of the attribute to get the value from
+| PropertyNamespace | Optional        | Specifies (if required) the namespace of the property
 
 ### Example
 
@@ -17,8 +18,8 @@ We want to convert the [Microsoft.Phone.Shell.ApplicationBarIconButton.IconUri](
 
 
 ```xml
-<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers'
-         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=XamlMapper'
+<MapUnit xmlns='clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers'
+         xmlns:xmap='clr-namespace:Mobilize.XamlMappers;assembly=Mobilize.XamlMapper'
          xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' >
     <MapUnit.Elements>
         <xmap:XamlElementMapper ElementName="ApplicationBarIconButton" ElementNamespace="clr-namespace:Microsoft.Phone.Shell;assembly=Microsoft.Phone">

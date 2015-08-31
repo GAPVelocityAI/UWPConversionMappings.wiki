@@ -78,12 +78,12 @@ In order to archive this conversion we need to do the following changes:
 
 ### Conversion
 
-he first thing we need to define is a mapping for theSystem.Windows.Controls.MessageBox class. And also specify that the equivalent member need async conversion.
+he first thing we need to define is a mapping for the System.Windows.Controls.MessageBox class. And also specify that the equivalent member need async conversion.
 
 **-- UWP Conversion tool code mapping --**
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="System.Windows.MessageBox">
       <map:CodeMapPackage.Maps>

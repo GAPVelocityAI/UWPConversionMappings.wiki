@@ -27,8 +27,8 @@ In this case we need to create a 'Type' mapping that allows us to convert type r
 ** -- Converter mapping -- ***
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-   xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+   xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
 
    <map:CodeMapPackage Type="System.Windows.Controls.Button">
       <map:CodeMap Kind="Type">
@@ -77,7 +77,7 @@ Conversion for using declarations
 **-- Converter namespace mapping --**
 
 ```xml
-<NamespaceMappings xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Namespaces;assembly=ExtensibleMappers">
+<NamespaceMappings xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Namespaces;assembly=Mobilize.ExtensibleMappers">
 	<Replace Old="System.Windows.Controls" New="Windows.UI.Xaml.Controls"/>
 </NamespaceMappings>
 ```

@@ -17,8 +17,8 @@ Removes the statement where the current expression is contained.
 In this example we remove the statement where the call to an artificial class is made.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
 	<MapUnit.Elements>
 		<map:CodeMapPackage Type="MyNamespace.MyClass">
 			<map:CodeMapPackage.Maps>

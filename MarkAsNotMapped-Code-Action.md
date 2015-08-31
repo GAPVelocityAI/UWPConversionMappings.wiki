@@ -12,8 +12,8 @@ This mapping action has no properties.
 Say that we want to mark uses of the `LongListSelector.IsGroupingEnabled` property as "not mapped". The following mapper definition shows how to use the `MarkAsNotMapped` code action to do this.
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.Controls.LongListSelector">
       <map:CodeMapPackage.Maps>

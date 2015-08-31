@@ -18,8 +18,8 @@ This code mapping condition is useful when trying to test conditions on method c
 The following example captures the first (Position = 0) and second (Position = 1) arguments of calls to `Microsoft.Phone.Maps.Controls.Map.SetView` in order to transform them to calls to `MapControl.TrySetView` .
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.Maps.Controls.Map">
       <map:CodeMapPackage.Maps>

@@ -59,8 +59,8 @@ By specifying the COMPLETED_PATTERN_EVENTS and COMPLETED_PATTERN_METHODS metatad
 For example for the `Contacts`/`SearchCompleted`/`SearchAsync` operation we can specify the following mapping:
 
 ```xml
-<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=ExtensibleMappers"
-         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=ExtensibleMappers">
+<MapUnit xmlns="clr-namespace:Mobilize.Mappers.Extensibility.Core;assembly=Mobilize.ExtensibleMappers"
+         xmlns:map="clr-namespace:Mobilize.Mappers.Extensibility.Code;assembly=Mobilize.ExtensibleMappers">
   <MapUnit.Elements>
     <map:CodeMapPackage Type="Microsoft.Phone.UserData.Contacts">
       <map:CodeMapPackage.Maps>
