@@ -78,6 +78,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 **XAML mapping actions**
 
 - [ActionSequence](wiki/ActionSequence-Xaml-Mapping-Action)
+- [AddParentElementResource](wiki/AddParentElementResource-Xaml-Mapping-Action)
 - [AddStatementToConstructorFromTemplate](wiki/AddStatementToConstructorFromTemplate-Xaml-Mapping-Action)
 - [BindPropertyValueElement Xaml mapping action](wiki/BindPropertyValueElement-Xaml-mapping-action)
 - [ChangeEventHandlerEventArgsType](wiki/ChangeEventHandlerEventArgsType-Xaml-Mapping-Action)
