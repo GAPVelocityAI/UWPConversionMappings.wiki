@@ -170,4 +170,4 @@ public Form1()
 - The statement must be a valid C# statement (see )
 - The statement is added at the end of the constructor
 - The '$elementName' template variable has a valid value if the current element has the x:Name property.
-- The '$propertyValue' template variable has a valid value if the value of the current property can be represented as a C# indentifier (see https://msdn.microsoft.com
+- The '$propertyValue' template variable has a valid value if the value of the current property can be represented as a C# indentifier (see https://msdn.microsoft.com/en-us/library/aa664670.aspx)
