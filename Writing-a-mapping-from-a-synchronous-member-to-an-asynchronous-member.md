@@ -43,15 +43,9 @@ This operation requires several changes to the code. The following code snippet 
 partial class MyPage ...
 {
     ...
-    private
-
-
-      async void OnClick(object sender, RoutedEventArgs e)
+    private async void OnClick(object sender, RoutedEventArgs e)
     {
-       var init =
-
-
-      await DoSomeOperationSetup();
+       var init = await DoSomeOperationSetup();
        StartSomeOperation(init);
     }
     ...
