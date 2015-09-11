@@ -1,9 +1,9 @@
 ### Usage
-
+```
 <map:WithMethodCall>
     ... sub  conditions ...
 </map:WithMethodCall>
-
+```
 ### Description
 
 This condition verifies that the current expression is a method call. It also allows to test conditions on the method call.
