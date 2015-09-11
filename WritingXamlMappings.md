@@ -35,7 +35,7 @@ The UWP conversion tool provides a mechanism for creating mappings of Xaml code.
 ```
 
 
-The previous mapping definition shows the definition of a MapUnit that contains a mapping for the "WebBrowser" control .
+The previous mapping definition shows the definition of a `MapUnit` that contains a mapping for the `WebBrowser` control .
 
 
 
@@ -64,7 +64,7 @@ An empty "Map unit" looks like this:
 
 
 
-The "XamlElementMapper" element defines mappings for a XamlElement. An empty mapper for the WebBrowser control (https://msdn.microsoft.com/en-us/library/windows/apps/microsoft.phone.controls.webbrowser%28v=vs.105%29.aspx) looks like this:
+The `XamlElementMapper` element defines mappings for a XAML element. An empty mapper for the `WebBrowser` control (https://msdn.microsoft.com/en-us/library/windows/apps/microsoft.phone.controls.webbrowser%28v=vs.105%29.aspx) looks like this:
 
 ```xml
 ...
@@ -82,7 +82,7 @@ The "XamlElementMapper" element defines mappings for a XamlElement. An empty map
 ### Mappings
 
 
-Inside `XamlElementMapper` we can define mappings for the current element . For example the equivalent control to WebBrowser is the `WebView` control (https://msdn.microsoft.com/library/windows/apps/windows.ui.xaml.controls.webview.aspx) . We can write a mapping for the element name as follows:
+Inside `XamlElementMapper` we can define mappings for the current element . For example the equivalent control to `WebBrowser` is the `WebView` control (https://msdn.microsoft.com/library/windows/apps/windows.ui.xaml.controls.webview.aspx) . We can write a mapping for the element name as follows:
 
  ```xml
 <xmap:XamlMap Kind="Element">

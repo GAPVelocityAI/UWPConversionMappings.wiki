@@ -13,10 +13,10 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 
 - [Writing code mappings](wiki/WritingCodeMappings)
 - [Writing XAML Mappings](wiki/WritingXamlMappings)
+- [Writing a mapping from a sync member to an async member](wiki/Writing-a-mapping-from-a-synchronous-member-to-an-asynchronous-member)
 - [Writing a mapping for event handlers](wiki/Writing-a-mapping-for-event-handlers)
 - [Writing a mapping for interface implementations](wiki/Writing-a-mapping-for-interface-implementations)
 - [Writing a mapping for using an initialization pattern](wiki/Writing-a-mapping-for-using-an-initialization-pattern)
-- [Writing a mapping from a sync member to an async member](wiki/Writing-a-mapping-from-a-synchronous-member-to-an-asynchronous-member)
 - [Writing a mapping using a completed action pattern](wiki/Writing-a-mapping-using-a-completed-action-pattern)
 - [Writing a simple namespace mapping for a control](wiki/Writing-a-simple-namespace-mapping-for-a-control)
 - [Writing case based conditional mappings](wiki/Writing-case-based-conditional-mappings)
