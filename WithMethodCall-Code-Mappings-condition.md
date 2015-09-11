@@ -1,5 +1,5 @@
 ### Usage
-```
+```xml
 <map:WithMethodCall>
     ... sub  conditions ...
 </map:WithMethodCall>

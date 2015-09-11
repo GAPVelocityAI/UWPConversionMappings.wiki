@@ -2,7 +2,7 @@
 
 ```xml
 <map:ReplaceClassUsage NewNamespace="NEW-NAMESPACE" NewClassName="NEW-CLASS-NAME" />
-```xml
+```
 
 Also, for renames that include generic parameters:
 
