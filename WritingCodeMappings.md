@@ -43,10 +43,10 @@ The `CodeMap` element specify the way a member of the `CodePackage` class is con
 
 | Kind                    |  Description                                                                  | More information / Examples
 |-------------------------|-------------------------------------------------------------------------------|-------------------
-| Assign                  |  Acts on assignment expressions  to the current member (ex. `x.Prop = 1`)     | [WithAssignment ](wiki/WithAssignment-Code-Mapping-Condition)
-| Call                    |  Acts on method call expression for the current member (ex `x.Foo()` )        | [WithMethodCall ](wiki/WithMethodCall-Code-Mappings-condition)
-| ElementAccess           |  Acts on indexer access expressions such as (ex. `x.Foo["x"]`)                | [RedirectIndexer](wiki/RedirectIndexer-Code-Mapping-Action)
-| EventDecl               |  Acts on event handlers for a given event of the current mapping class        |  [Writing a mapping for event handlers](wiki/Writing-a-mapping-for-event-handlers)
-| InterfaceImplementation |  Acts on interface implementations of the current type (if it is an interface)| [Writing a mapping for interface implementations](wiki/Writing-a-mapping-for-interface-implementations)
-| New                     |  Acts on constructor invocations of the current type                          | [WithConstructorCall ](wiki/WithConstructorCall-Code-Mapping-Condition)
-| Type                    |  Acts on type usages (variable declarations, fields , parameters, etc.)       | [ReplaceClassUsage](wiki/ReplaceClassUsage-Code-Mapping-Action)
+| Assign                  |  Acts on assignment expressions  to the current member (ex. `x.Prop = 1`)     | [WithAssignment ](/MobilizeNet/UWPConversionMappings/wiki/WithAssignment-Code-Mapping-Condition)
+| Call                    |  Acts on method call expression for the current member (ex `x.Foo()` )        | [WithMethodCall ](/MobilizeNet/UWPConversionMappings/wiki/WithMethodCall-Code-Mappings-condition)
+| ElementAccess           |  Acts on indexer access expressions such as (ex. `x.Foo["x"]`)                | [RedirectIndexer](/MobilizeNet/UWPConversionMappings/wiki/RedirectIndexer-Code-Mapping-Action)
+| EventDecl               |  Acts on event handlers for a given event of the current mapping class        |  [Writing a mapping for event handlers](/MobilizeNet/UWPConversionMappings/wiki/Writing-a-mapping-for-event-handlers)
+| InterfaceImplementation |  Acts on interface implementations of the current type (if it is an interface)| [Writing a mapping for interface implementations](/MobilizeNet/UWPConversionMappings/wiki/Writing-a-mapping-for-interface-implementations)
+| New                     |  Acts on constructor invocations of the current type                          | [WithConstructorCall ](/MobilizeNet/UWPConversionMappings/wiki/WithConstructorCall-Code-Mapping-Condition)
+| Type                    |  Acts on type usages (variable declarations, fields , parameters, etc.)       | [ReplaceClassUsage](/MobilizeNet/UWPConversionMappings/wiki/ReplaceClassUsage-Code-Mapping-Action)
