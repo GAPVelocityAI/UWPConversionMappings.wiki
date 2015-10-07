@@ -22,7 +22,7 @@ As expected this code will not compile on UWP since the `System.Windows.Controls
 
 Also an entry on the conversion report is generated for this scenario
 
-## In Xaml
+## Xaml
 
 This kinds of situations may also occur in XAML mappings. For example:
 
@@ -47,7 +47,7 @@ Then the generated code will have the following element:
 
 The 'not upgraded' error/warning is generated only when the creator of a mapping explicitly indicated that an element has no equivalent on UWP.
 
-This can be accomplished by using the [MarkAsNotMapped](wiki/MarkAsNotMapped-Code-Action)] code action or the [MarkAsNotMapped](wiki/MarkAsNotMapped-Xaml-Mapping-Action) XAML mapping action.
+This can be accomplished by using the [MarkAsNotMapped](https://github.com/MobilizeNet/UWPConversionMappings/wiki/MarkAsNotMapped-Code-Action) code action or the [MarkAsNotMapped](https://github.com/MobilizeNet/UWPConversionMappings/wiki/MarkAsNotMapped-Xaml-Mapping-Action) XAML mapping action.
 
 For API that have no mapping the tool generate a different warning. For example:
 
