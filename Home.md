@@ -62,6 +62,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [AssignNameToArgumentRange](wiki/AssignNameToArgumentRange-condition)
 - [IsExpressionOfType ](wiki/IsExpressionOfType-Code-Mapping-Condition)
 - [IsStringLiteralMatchingRegex ](wiki/IsStringLiteralMatchingRegex-Code-Mapping-Condition)
+- [IsUsedAsExpression ](wiki/IsUsedAsExpression-Code-Mapping-Condition)
 - [WithArgument ](wiki/WithArgument-Code-Mappings-condition)
 - [WithAssignment ](wiki/WithAssignment-Code-Mapping-Condition)
 - [WithAssignmentLeftSide ](wiki/WithAssignmentLeftSide-Code-Mapping-Condition)
