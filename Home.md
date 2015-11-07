@@ -56,7 +56,9 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 
 **Code Mapping Conditions**
 
-- [AllConditionsApply ](wiki/AllConditionsApply-Code-Mapping-Condition)
+- [ApplyToMethodDeclaration](wiki/ApplyToMethodDeclaration-Code-Mapping-Condition)
+- [AllConditionsApply](wiki/AllConditionsApply-Code-Mapping-Condition)
+- [AnyConditionApplies](wiki/AnyConditionApplies-Code-Mapping-Condition)
 - [ArgumentCount ](wiki/ArgumentCount-Code-Mappings-condition)
 - [AssignName ](wiki/AssignName-Code-Mappings-condition)
 - [AssignNameToArgumentRange](wiki/AssignNameToArgumentRange-condition)
@@ -81,7 +83,7 @@ This wiki contains documentation on how to create mappings for the *Windows Phon
 - [ActionSequence](wiki/ActionSequence-Xaml-Mapping-Action)
 - [AddParentElementResource](wiki/AddParentElementResource-Xaml-Mapping-Action)
 - [AddStatementToConstructorFromTemplate](wiki/AddStatementToConstructorFromTemplate-Xaml-Mapping-Action)
-- [BindPropertyValueElement Xaml mapping action](wiki/BindPropertyValueElement-Xaml-mapping-action)
+- [BindPropertyValueElement Xaml mapping actionaqny](wiki/BindPropertyValueElement-Xaml-mapping-action)
 - [ChangeEventHandlerEventArgsType](wiki/ChangeEventHandlerEventArgsType-Xaml-Mapping-Action)
 - [CommentOutElement](wiki/CommentOutElement-Xaml-Mapping-Action)
 - [CommentOutProperty](wiki/CommentOutProperty-Xaml-Mapping-Action)
